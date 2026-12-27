@@ -1,0 +1,40 @@
+{
+  "name": "pdf-annotations",
+  "author": "Z",
+  "url": "https://github.com/Fly1018/pdf-annotations",
+  "version": "0.1.0",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "browser-desktop"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "PDF Annotations",
+    "zh-CN": "PDF 标注"
+  },
+  "description": {
+    "default": "Collect, filter and cite PDF annotations across the workspace.",
+    "zh-CN": "汇总、筛选和引用工作区中的 PDF 标注。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "funding": {
+    "custom": []
+  },
+  "keywords": [
+    "pdf",
+    "annotation",
+    "highlight",
+    "标注",
+    "PDF"
+  ]
+}
